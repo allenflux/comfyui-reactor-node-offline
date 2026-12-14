@@ -1,4 +1,4 @@
-# comfyui-reactor-node · 接线图册
+# ReActor · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-01.md)
 
@@ -18,17 +18,7 @@
 
 工作流标识 `ReActorMaskHelper`　·　菜单 `🌌 ReActor`
 
-```mermaid
-flowchart LR
-    N["ReActor   Masking Helper"]
-    A["bbox_crop_factor · FLOAT<br/>bbox_dilation · INT<br/>bbox_drop_size · INT<br/>bbox_expansion · INT<br/>另有 13 项"] -->|必填| N
-    B["mask_optional · MASK"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>MASK<br/>MASK_PREVIEW · IMAGE<br/>SWAPPED_FACE · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ReActor 🌌 Masking Helper · 接线图](art/node-011.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -61,15 +51,7 @@ flowchart LR
 
 工作流标识 `ReActorOptions`　·　菜单 `🌌 ReActor`
 
-```mermaid
-flowchart LR
-    N["ReActor   Options"]
-    A["console_log_level · COMBO<br/>detect_gender_input · COMBO<br/>detect_gender_source · COMBO<br/>input_faces_index · STRING<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["OPTIONS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ReActor 🌌 Options · 接线图](art/node-012.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -89,17 +71,7 @@ flowchart LR
 
 工作流标识 `ReActorSetWeight`　·　菜单 `🌌 ReActor`
 
-```mermaid
-flowchart LR
-    N["ReActor   Set Face Swap Weight"]
-    A["faceswap_weight · COMBO<br/>input_image · IMAGE"] -->|必填| N
-    B["face_model · FACE_MODEL<br/>source_image · IMAGE"] -->|可选| N
-    N -->|输出| Z["INPUT_IMAGE · IMAGE<br/>FACE_MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ReActor 🌌 Set Face Swap Weight · 接线图](art/node-013.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -118,17 +90,7 @@ flowchart LR
 
 工作流标识 `ReActorRestoreFaceAdvanced`　·　菜单 `🌌 ReActor`
 
-```mermaid
-flowchart LR
-    N["Restore Face Advanced   ReActor"]
-    A["codeformer_weight · FLOAT<br/>face_selection · COMBO<br/>facedetection · COMBO<br/>image · IMAGE<br/>另有 2 项"] -->|必填| N
-    B["reverse_order · BOOLEAN<br/>sort_by · COMBO<br/>take_count · INT<br/>take_start · INT"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Restore Face Advanced 🌌 ReActor · 接线图](art/node-014.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -150,15 +112,7 @@ flowchart LR
 
 工作流标识 `ReActorRestoreFace`　·　菜单 `🌌 ReActor`
 
-```mermaid
-flowchart LR
-    N["Restore Face   ReActor"]
-    A["codeformer_weight · FLOAT<br/>facedetection · COMBO<br/>image · IMAGE<br/>model · COMBO<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Restore Face 🌌 ReActor · 接线图](art/node-015.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -175,17 +129,7 @@ flowchart LR
 
 工作流标识 `ReActorSaveFaceModel`　·　菜单 `🌌 ReActor`
 
-```mermaid
-flowchart LR
-    N["Save Face Model   ReActor"]
-    A["face_model_name · STRING<br/>save_mode · BOOLEAN<br/>select_face_index · INT"] -->|必填| N
-    B["face_model · FACE_MODEL<br/>image · IMAGE"] -->|可选| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Save Face Model 🌌 ReActor · 接线图](art/node-016.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -203,15 +147,7 @@ flowchart LR
 
 工作流标识 `ReActorUnload`　·　菜单 `🌌 ReActor`
 
-```mermaid
-flowchart LR
-    N["Unload ReActor Models   ReActor"]
-    A["trigger · IMAGE"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Unload ReActor Models 🌌 ReActor · 接线图](art/node-017.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

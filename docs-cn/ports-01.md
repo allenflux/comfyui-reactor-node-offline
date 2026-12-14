@@ -1,4 +1,4 @@
-# comfyui-reactor-node · 接线图册
+# ReActor · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[下一页](ports-02.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `ReActorBuildFaceModel`　·　菜单 `🌌 ReActor`
 
-```mermaid
-flowchart LR
-    N["Build Blended Face Model   ReActor"]
-    A["compute_method · COMBO<br/>face_model_name · STRING<br/>save_mode · BOOLEAN<br/>send_only · BOOLEAN"] -->|必填| N
-    B["face_models · FACE_MODEL<br/>images · IMAGE"] -->|可选| N
-    N -->|输出| Z["FACE_MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Build Blended Face Model 🌌 ReActor · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -51,15 +41,7 @@ flowchart LR
 
 工作流标识 `ImageRGBA2RGB`　·　菜单 `🌌 ReActor`
 
-```mermaid
-flowchart LR
-    N["Convert RGBA to RGB   ReActor"]
-    A["image · IMAGE"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Convert RGBA to RGB 🌌 ReActor · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -72,17 +54,7 @@ flowchart LR
 
 工作流标识 `DLSS5FrameEnhancer`　·　菜单 `🌌 ReActor`
 
-```mermaid
-flowchart LR
-    N["DLSS5 Frame Enhancer   ReActor"]
-    A["auto_mask · BOOLEAN<br/>color_strength · FLOAT<br/>face_skin_protection · FLOAT<br/>grain_preservation · FLOAT<br/>另有 8 项"] -->|必填| N
-    B["mask · MASK"] -->|可选| N
-    N -->|输出| Z["enhanced_image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![DLSS5 Frame Enhancer 🌌 ReActor · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -107,15 +79,7 @@ flowchart LR
 
 工作流标识 `ReActorFaceSimilarity`　·　菜单 `🌌 ReActor`
 
-```mermaid
-flowchart LR
-    N["Face Similarity   ReActor"]
-    A["image1 · IMAGE<br/>image2 · IMAGE"] -->|必填| N
-    N -->|输出| Z["similarity_float · FLOAT<br/>similarity_text · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Face Similarity 🌌 ReActor · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -130,15 +94,7 @@ flowchart LR
 
 工作流标识 `ReActorImageDublicator`　·　菜单 `🌌 ReActor`
 
-```mermaid
-flowchart LR
-    N["Image Dublicator (List)   ReActor"]
-    A["count · INT<br/>image · IMAGE"] -->|必填| N
-    N -->|输出| Z["IMAGES · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Dublicator (List) 🌌 ReActor · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -152,15 +108,7 @@ flowchart LR
 
 工作流标识 `ReActorLoadFaceModel`　·　菜单 `🌌 ReActor`
 
-```mermaid
-flowchart LR
-    N["Load Face Model   ReActor"]
-    A["face_model · COMBO"] -->|必填| N
-    N -->|输出| Z["FACE_MODEL<br/>FACE_MODEL_NAME · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load Face Model 🌌 ReActor · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -174,17 +122,7 @@ flowchart LR
 
 工作流标识 `ReActorMakeFaceModelBatch`　·　菜单 `🌌 ReActor`
 
-```mermaid
-flowchart LR
-    N["Make Face Model Batch   ReActor"]
-    A["face_model1 · FACE_MODEL"] -->|必填| N
-    B["face_model10 · FACE_MODEL<br/>face_model2 · FACE_MODEL<br/>face_model3 · FACE_MODEL<br/>face_model4 · FACE_MODEL<br/>另有 5 项"] -->|可选| N
-    N -->|输出| Z["FACE_MODELS · FACE_MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Make Face Model Batch 🌌 ReActor · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -206,15 +144,7 @@ flowchart LR
 
 工作流标识 `ReActorFaceBoost`　·　菜单 `🌌 ReActor`
 
-```mermaid
-flowchart LR
-    N["ReActor   Face Booster"]
-    A["boost_model · COMBO<br/>codeformer_weight · FLOAT<br/>enabled · BOOLEAN<br/>interpolation · COMBO<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["FACE_BOOST"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ReActor 🌌 Face Booster · 接线图](art/node-008.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -232,17 +162,7 @@ flowchart LR
 
 工作流标识 `ReActorFaceSwap`　·　菜单 `🌌 ReActor`
 
-```mermaid
-flowchart LR
-    N["ReActor   Fast Face Swap"]
-    A["codeformer_weight · FLOAT<br/>console_log_level · COMBO<br/>detect_gender_input · COMBO<br/>detect_gender_source · COMBO<br/>另有 8 项"] -->|必填| N
-    B["face_boost · FACE_BOOST<br/>face_model · FACE_MODEL<br/>source_image · IMAGE"] -->|可选| N
-    N -->|输出| Z["SWAPPED_IMAGE · IMAGE<br/>FACE_MODEL<br/>ORIGINAL_IMAGE · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ReActor 🌌 Fast Face Swap · 接线图](art/node-009.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -271,17 +191,7 @@ flowchart LR
 
 工作流标识 `ReActorFaceSwapOpt`　·　菜单 `🌌 ReActor`
 
-```mermaid
-flowchart LR
-    N["ReActor   Fast Face Swap  OPTIONS"]
-    A["codeformer_weight · FLOAT<br/>enabled · BOOLEAN<br/>face_restore_model · COMBO<br/>face_restore_visibility · FLOAT<br/>另有 3 项"] -->|必填| N
-    B["face_boost · FACE_BOOST<br/>face_model · FACE_MODEL<br/>options · OPTIONS<br/>source_image · IMAGE"] -->|可选| N
-    N -->|输出| Z["SWAPPED_IMAGE · IMAGE<br/>FACE_MODEL<br/>ORIGINAL_IMAGE · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ReActor 🌌 Fast Face Swap (OPTIONS) · 接线图](art/node-010.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
